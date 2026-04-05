@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Preview | AI College Counselor</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .phone-frame {
+            width: 390px;
+            height: 844px;
+            background: #000;
+            border-radius: 50px;
+            padding: 12px;
+            box-shadow: 
+                0 0 0 3px #333,
+                0 50px 100px rgba(0,0,0,0.5),
+                inset 0 0 10px rgba(255,255,255,0.1);
+            position: relative;
+        }
+
+        .phone-screen {
+            width: 100%;
+            height: 100%;
+            border-radius: 40px;
+            overflow: hidden;
+            background: #020617;
+        }
+
+        .phone-screen iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .notch {
+            position: absolute;
+            top: 12px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 150px;
+            height: 30px;
+            background: #000;
+            border-radius: 0 0 20px 20px;
+            z-index: 10;
+        }
+
+        .btn-side {
+            position: absolute;
+            width: 4px;
+            background: #333;
+            border-radius: 2px;
+        }
+        .btn-power { right: -4px; top: 180px; height: 80px; }
+        .btn-vol-up { left: -4px; top: 150px; height: 50px; }
+        .btn-vol-down { left: -4px; top: 210px; height: 50px; }
+        .btn-mute { left: -4px; top: 100px; height: 30px; }
+
+        .title {
+            position: fixed;
+            top: 2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+        .title span { color: #f97316; }
+
+        .info {
+            position: fixed;
+            bottom: 1.5rem;
+            color: rgba(255,255,255,0.4);
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="title">AI College Counselor <span>Mobile</span></div>
+
+    <div class="phone-frame">
+        <div class="notch"></div>
+        <div class="btn-side btn-power"></div>
+        <div class="btn-side btn-vol-up"></div>
+        <div class="btn-side btn-vol-down"></div>
+        <div class="btn-side btn-mute"></div>
+        <div class="phone-screen">
+            <iframe src="/mobile" id="mobileFrame"></iframe>
+        </div>
+    </div>
+
+    <div class="info">iPhone 14 (390 × 844)</div>
+</body>
+</html>

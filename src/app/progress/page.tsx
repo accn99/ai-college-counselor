@@ -38,8 +38,8 @@ const allAsData: MilestoneData[] = [
     { year: 2024, title: 'International Mathematical Olympiad Gold Medal', category: 'Math' },
     { year: 2024, title: 'Regeneron STS Top 10 Finalist', category: 'Science' },
     { year: 2024, title: 'Valedictorian, Class of 2024', category: 'Academic' },
-    { year: 2025, title: 'ACM ICPC World Finals Gold Medal', category: 'CS' },
-    { year: 2025, title: 'Harvard Crimson Editor-in-Chief', category: 'Leadership' },
+    { year: 2026, title: 'ACM ICPC World Finals Gold Medal', category: 'CS' },
+    { year: 2026, title: 'Harvard Crimson Editor-in-Chief', category: 'Leadership' },
     { year: 2026, title: 'William Lowell Putnam Fellow (Top 5)', category: 'Math' },
     { year: 2026, title: 'Barry Goldwater Scholarship Recipient', category: 'Research' }
 ]
@@ -66,8 +66,8 @@ const allSportsData: MilestoneData[] = [
     { year: 2024, title: '5-Star Recruit Ranked #1 Nationally', category: 'Football' },
     { year: 2024, title: 'State Championship Undefeated Season', category: 'Football' },
     { year: 2024, title: 'NCAA Track & Field 100m Dash Champion', category: 'Track' },
-    { year: 2025, title: 'Heisman Trophy Winner', category: 'Football' },
-    { year: 2025, title: 'CFP National Championship Game MVP', category: 'Football' },
+    { year: 2026, title: 'Heisman Trophy Winner', category: 'Football' },
+    { year: 2026, title: 'CFP National Championship Game MVP', category: 'Football' },
     { year: 2026, title: 'NFL Draft Top 3 Overall Pick Projection', category: 'Professional' }
 ]
 
@@ -94,8 +94,8 @@ const allExtracurricularsData: MilestoneData[] = [
     { year: 2024, title: 'World Economic Forum Main Stage Speaker', category: 'Leadership' },
     { year: 2024, title: 'Published Best-Selling Manifesto (100 languages)', category: 'Writing' },
     { year: 2024, title: 'Instagram/TikTok Most Followed (500M)', category: 'Influence' },
-    { year: 2025, title: 'Nobel Peace Prize Laureate (Youngest)', category: 'Global' },
-    { year: 2025, title: 'UN General Assembly Keynote (193 Heads)', category: 'Diplomacy' },
+    { year: 2026, title: 'Nobel Peace Prize Laureate (Youngest)', category: 'Global' },
+    { year: 2026, title: 'UN General Assembly Keynote (193 Heads)', category: 'Diplomacy' },
     { year: 2026, title: 'TIME Magazine Person of the Century', category: 'Recognition' }
 ]
 
